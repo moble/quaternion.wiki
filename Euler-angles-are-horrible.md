@@ -1,4 +1,4 @@
-I may be quite subtle about this, but I despise Euler angles — and not just because they are the single most common cause of ridiculous "bug" reports.  They are *intrinsically* utterly terrible.  Quaternions are faster, more accurate, basically free of singularities, more intuitive, and generally easier to understand.  You can work entirely without Euler angles (I certainly do).  You absolutely never need them on a fundamental level.  But if you really have to use them for some practical reason (presumably because you interact with very old and unintelligent people who insist that you speak their idiotic language), they are supported at a basic level.
+I hope I'm not being too subtle about this: I despise Euler angles — and not just because they are the single most common cause of ridiculous "bug" reports.  They are *intrinsically* utterly terrible.  Quaternions are faster, more accurate, basically free of singularities, more intuitive, and generally easier to understand.  You can work entirely without Euler angles — I certainly do, even though [I do some](https://aip.scitation.org/doi/10.1063/1.4962723) pretty [complicated stuff](https://journals.aps.org/prd/abstract/10.1103/PhysRevD.93.084031) with rotations.  You absolutely never need Euler angles on a fundamental level.  But if you really have to use them for some practical reason (presumably because you interact with very old and unintelligent people who insist that you speak their idiotic language), they are supported by this software module.
 
 ## Conventions
 
@@ -26,15 +26,15 @@ instead of `(0, 0, 0, -1)` or `(1, 0, 0, 0)`, which really are actual convention
 
 ## Opening issues and pull requests
 
-There are just two places in this code that use Euler angles: the functions `as_euler_angles` and `from_euler_angles`.  Before you open an issue relating to either of these, please read, understand, and come to truly believe in what I've written above.  You should also read through their docstrings ([here](https://github.com/moble/quaternion/blob/fd23cc2b449d17508032842d3e9ef5904cb6fdbd/__init__.py#L356-L390) and [here](https://github.com/moble/quaternion/blob/fd23cc2b449d17508032842d3e9ef5904cb6fdbd/__init__.py#L400-L427)) to understand what they do.
+There are just two places in this code that use Euler angles: the functions `as_euler_angles` and `from_euler_angles`.  Before you open an issue relating to either of these, please read, understand, and come to truly believe in what I've written above.  You should also read through the docstrings for those two functions ([here](https://github.com/moble/quaternion/blob/fd23cc2b449d17508032842d3e9ef5904cb6fdbd/__init__.py#L356-L390) and [here](https://github.com/moble/quaternion/blob/fd23cc2b449d17508032842d3e9ef5904cb6fdbd/__init__.py#L400-L427), respectively) to understand what they are intended to do, so that you're not just expecting something different.  It would also be nice if you could search through closed issues to make sure no one has brought up your point previously.
 
 If you still wish to open an issue or pull request that discusses Euler angles, *you must show evidence* that
 
-  1. You understand the definitions of Euler angles are subject to arbitrary choices.
+  1. You understand that the definitions of Euler angles are subject to arbitrary choices.
   2. You understand that I have made a certain set of choices that may differ from yours but are not "wrong" in any sense.
-  3. Even within my conventions, there is something about my code that is wrong or could be tangibly improved.
+  3. Even assuming my conventions, there is something about my code that is wrong or could be substantially improved.
 
-If you don't show evidence of *all three* of these, I will close your issue or pull request, and just point you here.  
+If you don't show evidence of *all three* of these, I will close your issue or pull request and point you here.  If I'm in a good mood, I might leave it at that and not call you names.
 
 ***Do not, under any circumstances, bother opening an issue that claims my choice of conventions is wrong.***  I will close the issue without further comment, and will likely be openly hostile to you if you attempt to interact with me in any other way, ever.  I'm already annoyed with you that you made me think about Euler angles; don't make it worse by being ignorant.  If you don't like my choices, feel free to copy my code and alter it to suit your needs.
 
