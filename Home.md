@@ -1,1 +1,3 @@
-Welcome to the quaternion wiki!
+This code provides an interface for using quaternions directly and efficiently in python, with good integration with `numpy`.  The core of the code is written in C, which makes it very fast.  Every effort is made to provide all the most common functions needed to manipulate quaternions.
+
+[Quaternions](https://en.wikipedia.org/wiki/Quaternion) are collections of four numbers, much as complex numbers are collections of two numbers.  Just as with complex numbers, quaternions can be added, subtracted, multiplied, and divided by each other.  And in the same way, we can take exponentials and logarithms of quaternions.  Their most common use is to describe rotations in three-dimensional space.  This package encapsulates quaternions as objects in python and implements each of the operations described above, as well as many others.
