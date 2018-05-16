@@ -36,7 +36,7 @@ If you still wish to open an issue or pull request that discusses Euler angles, 
   2. You understand that I have made a certain set of choices that may differ from yours but are not "wrong" in any sense.
   3. Even assuming my conventions, there is something about my code that is wrong or could be substantially improved.
 
-If you don't show evidence of *all three* of these, I will close your issue or pull request and point you here.  If I'm in a good mood, I might leave it at that and not call you names.
+If you don't show evidence of *all three* of these, I will close your issue or pull request and point you here without further explanation.  If I'm in a good mood, I might leave it at that and not call you names directly, though your issue will get the [nuisance](https://github.com/moble/quaternion/issues?q=label%3Anuisance+is%3Aclosed) label.
 
 ***Do not, under any circumstances, bother opening an issue that claims my choice of conventions is wrong.***  I will close the issue without further comment, and will likely be openly hostile to you if you attempt to interact with me in any other way, ever.  I'm already annoyed with you that you made me think about Euler angles; don't make it worse by being ignorant.  If you don't like my choices, feel free to copy my code and alter it to suit your needs.
 
